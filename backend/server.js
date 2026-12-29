@@ -264,6 +264,10 @@ app.post("/api/contact", (req, res) => {
   res.status(201).json({ message: "Contact message saved.", entry });
 });
 
-app.listen(PORT, () => {
-  console.log(`WanderLust API running at http://localhost:${PORT}`);
-});
+export default app;
+
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`WanderLust API running at http://localhost:${PORT}`);
+  });
+}
