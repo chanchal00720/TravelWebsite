@@ -1,0 +1,16 @@
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  border: none;
+}
+
+body {
+  background: #ffffff;
+  color: #202b36;
+  overflow-x: hidden;
+}

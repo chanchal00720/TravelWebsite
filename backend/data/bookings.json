@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bk_1798521023816",
+    "destinationId": "maldives",
+    "destinationName": "Maldives",
+    "fullName": "Krutika Sabu",
+    "email": "krutika@gmail.com",
+    "month": "2026-12",
+    "travelers": "2",
+    "createdAt": "2026-12-29T05:10:23.816Z"
+  },
+  {
+    "id": "bk_1798520091073",
+    "destinationId": "bali",
+    "destinationName": "Bali",
+    "fullName": "Chanchal Gopalkrishna Sabu",
+    "email": "chanchalsabu07@gmail.com",
+    "month": "2026-12",
+    "travelers": "2",
+    "createdAt": "2026-12-29T04:54:51.073Z"
+  }
+]
