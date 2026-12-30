@@ -4,7 +4,7 @@ export const destinations = [
     name: "Bali",
     country: "Indonesia",
     category: "Islands",
-    price: "$899",
+    price: "₹74,999",
     duration: "6 Days / 5 Nights",
     rating: "4.9",
     image:
@@ -32,7 +32,7 @@ export const destinations = [
     name: "Swiss Alps",
     country: "Switzerland",
     category: "Mountains",
-    price: "$1,499",
+    price: "₹1,24,999",
     duration: "7 Days / 6 Nights",
     rating: "4.9",
     image:
@@ -61,7 +61,7 @@ export const destinations = [
     name: "Santorini",
     country: "Greece",
     category: "Islands",
-    price: "$1,199",
+    price: "₹99,999",
     duration: "5 Days / 4 Nights",
     rating: "4.8",
     image:
@@ -88,7 +88,7 @@ export const destinations = [
     name: "Maldives",
     country: "Indian Ocean",
     category: "Beaches",
-    price: "$1,799",
+    price: "₹1,49,999",
     duration: "5 Days / 4 Nights",
     rating: "5.0",
     image:
@@ -115,7 +115,7 @@ export const destinations = [
     name: "Kyoto",
     country: "Japan",
     category: "Cities",
-    price: "$1,349",
+    price: "₹1,12,999",
     duration: "6 Days / 5 Nights",
     rating: "4.9",
     image:
@@ -143,7 +143,7 @@ export const destinations = [
     name: "Amalfi Coast",
     country: "Italy",
     category: "Beaches",
-    price: "$1,299",
+    price: "₹1,07,999",
     duration: "6 Days / 5 Nights",
     rating: "4.8",
     image:
